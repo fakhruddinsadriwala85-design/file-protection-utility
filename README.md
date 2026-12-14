@@ -20,7 +20,9 @@ A command-line tool that locks a file with a password, using AES-256-GCM and a k
 1. Install Python 3.10 or newer.
 2. Make a virtual environment and turn it on: `python -m venv .venv`, then `.venv\Scripts\activate` on Windows or `source .venv/bin/activate` on macOS and Linux.
 3. Install the package: `pip install -r requirements.txt`.
-4. The practice passphrase file is excluded from GitHub for security. Run the commands without -p to enter the password securely when prompted. A real password should never be stored in a public repository..
+4. Lock the practice payroll: `python protect.py lock data/payroll.csv`.
+5. Unlock it into a copy: `python protect.py unlock data/payroll.csv.enc -o unlocked.csv`.
+6. Run the checks: `python check.py`.
 
 ## How I checked it
 
@@ -29,7 +31,7 @@ A command-line tool that locks a file with a password, using AES-256-GCM and a k
 
 ## Passwords
 
-The practice passphrase is in data/passphrase.txt only so that the commands run without typing, and the practice files are made up. Without -p, File Lock asks for the password and shows nothing as you type. A real password never goes on the command line, in a file next to the data, or on GitHub.
+The practice passphrase file is excluded from GitHub for security. Run the commands without -p to enter the password securely when prompted. A real password should never be stored in a public repository.
 
 ## What this project taught me
 
