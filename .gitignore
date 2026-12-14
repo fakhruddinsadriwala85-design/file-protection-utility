@@ -1,0 +1,24 @@
+# The virtual environment: pip install -r requirements.txt brings it back
+.venv/
+venv/
+
+# Python's cache
+__pycache__/
+*.pyc
+
+# Left by a save that stopped halfway, and copies unlocked from files without .enc
+*.part
+*.unlocked
+
+# Secrets: never put these on GitHub
+data/passphrase.txt
+data/wrong-password.txt
+data/*-tampered.csv.enc
+data/payroll.csv.enc
+data/payroll-unlocked.csv
+.env
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+.vscode/
