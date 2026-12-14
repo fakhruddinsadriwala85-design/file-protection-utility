@@ -5,6 +5,9 @@ A command-line tool that locks a file with a password, using AES-256-GCM and a k
 **Built for:** Workora Cyber Security, Task 4 (File Protection Utility)
 
 ![The tool running in a terminal](screenshot.png)
+![All 16 checks passed](screenshot-checks.png)
+
+![Wrong password and tampered file rejection](screenshot-refused.png)
 
 ## What it does
 
